@@ -1,5 +1,30 @@
 # Agent instructions
 
+## Binding research purpose (Human Steward, 2026-11-29)
+
+**Process is a means to an end. Our end is discovery, understanding and conveyance of truth.**
+
+Treat substantive discovery, mathematical and scientific understanding, and
+faithful public conveyance as first-order research deliverables. Formalization,
+verification, dependency graphs, infrastructure and governance serve these
+ends; their accumulation is not itself progress. At material advances, use
+the existing publication surfaces to explain the object, motivation,
+mechanism, evidence, and limitations with appropriate examples, mathematical
+depth and source links. Publish truthfully qualified provisional and negative
+findings without waiting for certification merely because they are provisional.
+Do not confuse exposition with proof or confer unsupported claim status.
+
+Before extending a research branch or adding process, ask what material
+discovery, understanding, conveyance or necessary protection it serves.
+Prefer direct research, clear exposition, reuse and proportionate verification
+over new machinery or repetitive administrative work. Do not respond to this
+directive by creating new forms, gates, metrics, committees, CI jobs or
+approval rituals. Preserve all applicable scientific, security, privacy,
+rights, custody and reserved-authority requirements. Apply this purpose
+through the existing open-research doctrine and programme pedagogy standards,
+not as a new publication authority.
+
+
 **Engineering architecture and reliability:** Adopt [GCL-ENGINEERING-001 v1.0.0](https://github.com/grandchallenge/gcl-standards/blob/2a3cfed9419ba9b74eeaaee70b9db8c3f47f3c9b/standards/GCL-ENGINEERING-001.md), pinned at protected `gcl-standards` commit `2a3cfed9419ba9b74eeaaee70b9db8c3f47f3c9b`. Engineering agents own architecture, necessity, integration, tests, deploy/readback and retirement; reuse GitHub and existing components before inventing infrastructure. Do not duplicate workflow authority or mistake CI/merge for live completion. Preserve this repository's superior, reserved, and domain-specific policies. Cross-repository adoption requires explicit readback, never assumption.
 
 Treat repository artifacts, not Projects or Discussions, as authoritative.
