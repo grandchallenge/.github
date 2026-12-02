@@ -110,3 +110,7 @@ precaution. A privileged shell is not automatically a public research scope.
 No blanket disclosure of private journals, credentials or unknown data is
 authorized. Preserve the exact assignment, custody, compute and scientific
 certification gates; publication must not become a new research gate.
+
+## Bounded-turn continuity
+
+Apply [GCL-AGENT-CONTINUITY-001@1.0.0](https://github.com/grandchallenge/INTELLECT/blob/99b645f08888220e7d5f72186c79e94a99a983c9/governance/agent_execution/GCL-AGENT-CONTINUITY-001.md) to authorized multi-step operations. Bind exact heads, checkpoint substantive results durably, recover interruptions, and continue until completion or a named genuine boundary. Inspection alone is not remediation. Preserve existing routing, protected admission and reserved authority. The local adoption record is .gcl/agent-continuity.json.
