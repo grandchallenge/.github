@@ -1,5 +1,40 @@
 # Agent instructions
 
+## Binding public exposition principle (Human Steward, 2026-12-07)
+
+**Understanding should be as accessible as the research is rigorous.**
+
+For every consequential research advance, provide three complementary levels
+of public exposition:
+
+| Level | Audience | Purpose |
+| --- | --- | --- |
+| ELI5 | Everyone | Intuition and significance |
+| Educated layperson | Scientifically curious readers | Mechanism and implications |
+| Technical | Researchers | Mathematics, proofs and reproducible evidence |
+
+Explain the same advance at all three levels, with faithful examples and
+illustrations where they aid understanding. Preserve assumptions, limitations,
+attribution and the distinction between established results, provisional
+findings, conjectures and negative results at every level.
+
+Use [grandchallenge.ai](https://grandchallenge.ai/) as the public-facing reading
+destination, with discoverable links between levels and to authoritative
+programme documentation and reproducible evidence. GitHub is the evidentiary
+backbone, not the sole public reading destination. Reuse the existing Research
+Explained and programme documentary publication surfaces; one layered article
+with clear entry points is sufficient when it serves all three audiences.
+
+Apply this requirement within the existing research purpose, open-research
+doctrine, programme pedagogy and publication arrangements. Publish honestly
+qualified advances in the ordinary research cycle rather than waiting for
+certification merely because findings are provisional. Verify live delivery;
+if a concrete publication boundary prevents completion, record the outstanding
+exposition obligation and continue authorized research. No new approval ritual,
+claim ledger, certification authority, CI job or publication service is required.
+Preserve all existing security, privacy, third-party rights, custody, protected
+admission and reserved-authority boundaries.
+
 ## Binding research purpose (Human Steward, 2026-11-29)
 
 **Process is a means to an end. Our end is discovery, understanding and conveyance of truth.**
