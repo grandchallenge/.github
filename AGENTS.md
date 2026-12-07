@@ -70,6 +70,16 @@ infer approval from presence, assignment, silence, or a generic comment.
 Preserve repository-specific semantic checks. Never rewrite a claim status
 without an admitted MATHCERT record. Pin third-party Actions by full commit SHA.
 
+## Binding caller-side CONTROL preflight
+
+**Human Steward, 2026-12-06:** Predictable failures belong in preflight; unpredictable failures belong in recovery.
+
+Before any authenticated CONTROL `run_bash` call, apply the admitted [caller contract](https://github.com/grandchallenge/CONTROL/blob/6ed17d3cf5c1da405e4a81bd7394636e387f1d7b/docs/CALLER_PREFLIGHT.md) and [canonical portable guard](https://github.com/grandchallenge/CONTROL/blob/6ed17d3cf5c1da405e4a81bd7394636e387f1d7b/clients/bash-preflight.mjs). Validate the final command locally, including all comments and heredocs, against the inclusive 8192 UTF-8 byte limit, and check encoding, timeout and working-directory syntax before submission. In isolated code-mode callers, load the protected function declaration as specified by the contract and invoke the existing authenticated action only through it. Do not estimate byte length from tokens or characters.
+
+For larger authorized operations, prepare a source-pinned, content-verified script using existing governed staging; never blindly split a transaction, automatically retry an uncertain write, or repackage an explicitly denied operation. Preserve all existing safety, authority, custody, compute-placement, public-disclosure and protected-admission boundaries. Runtime validation remains authoritative.
+
+Apply this contract in the current invocation path, not by a separate diagnostic shell call. Repository agents and programmable consumers must explicitly adopt it through their protected entrypoints; shared instructions alone are not evidence of universal enforcement. Existing CONTROL audit counts provide the operational check without adding a new service or CI job.
+
 ## Binding CHAD-local Lean placement
 
 Apply the Human Steward's 2026-11-24 placement instruction in [MATH-PROGRAMME AGENTS.md](https://github.com/grandchallenge/MATH-PROGRAMME/blob/97d0f0d4b5aee119e4002778ecb870b66955aea9/AGENTS.md), reaffirmed 2026-11-25, to all new CHAD-local Lean development, scratch checks, replay preparation and bounded Lake builds. Before each local build use `~/.local/bin/gcl-lean-work status`, stage an exact source revision with `gcl-lean-work stage REPO EXACT_COMMIT PROJECT_SUBDIR NAME` (or `new NAME TOOLCHAIN` for scratch), seed only exact locked dependencies, and invoke `gcl-lean-work run NAME lean|lake ...`. Verify the resolved source, build, package, compiler, cache and temporary paths use the dedicated native ext4 NVMe-backed `/mnt/gcl-lean-work` or `/mnt/gcl-lean-ssd` volumes; do not merely move the compiler. Preserve exact toolchain/dependency pins, workspace isolation and capacity reserve. Existing HDD worktrees may remain for Git custody, not local compilation. On placement, mount or capacity failure, recover the SSD environment or use an authorized alternate runner; no silent HDD fallback and no bypass via absolute compiler paths. Record placement in local execution receipts. Do not remove other workers' active workspaces. This requirement does not alter protected review, evidence or certification gates.
