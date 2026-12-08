@@ -18,6 +18,19 @@ illustrations where they aid understanding. Preserve assumptions, limitations,
 attribution and the distinction between established results, provisional
 findings, conjectures and negative results at every level.
 
+Every research illustration must reveal a relationship, mechanism, obstruction,
+invariant, transformation or evidence pattern that the intended reader would
+otherwise struggle to understand. Choose the representation from the mathematics
+or science first. Use accurate, inspectable constructions for literal claims;
+identify schematic and metaphorical features and their limitations. Make the
+teaching purpose, relevant labels and claim boundary clear in the figure and
+adjacent explanation; provide meaningful accessible descriptions and verify
+legibility at the actual reading size. Revise or omit redundant, misleading or
+merely decorative research figures. A truthful but uninformative picture is not
+sufficient. Visual beauty should serve understanding, not impersonate evidence.
+Apply this within existing editorial and visual-pedagogy review arrangements;
+do not introduce another gate or expand a bounded documentary migration pilot.
+
 Use [grandchallenge.ai](https://grandchallenge.ai/) as the public-facing reading
 destination, with discoverable links between levels and to authoritative
 programme documentation and reproducible evidence. GitHub is the evidentiary
