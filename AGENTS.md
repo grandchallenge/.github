@@ -18,6 +18,40 @@ illustrations where they aid understanding. Preserve assumptions, limitations,
 attribution and the distinction between established results, provisional
 findings, conjectures and negative results at every level.
 
+### Editorial minimum — Human Steward, 2026-12-15
+
+**Convey not only what we know, but why it is worth knowing, what remains
+mysterious, and what discovering the answer might make possible.**
+
+For reader-facing research articles, programme introductions, documentaries
+and public manuscripts, correctness and accessibility are necessary but not
+sufficient. Convey the intellectual adventure of the actual inquiry. At the
+appropriate depth, establish why the question matters, what historical or
+contemporary developments make it timely, what is surprising or obstructive,
+what our particular investigation contributes, and what a resolution could
+enable. Make the connection from a local result to the wider scientific
+endeavour explicit without exaggerating its significance. Use concrete,
+source-grounded examples, illuminating figures, and a coherent narrative
+rather than a sequence of administrative or technical reports. Where relevant,
+give the reader a substantive unresolved question and the evidence needed to
+answer it.
+
+This is a minimum editorial expectation, not a fixed article template or
+ceiling on ambition. Review the complete reading experience, including the
+headline, opening, transitions, illustrations and conclusion. A reader should
+understand the stakes and want to understand the mechanism before encountering
+specialist machinery. A technical proof or evidence record retains its
+necessary status-first structure and precision; distinguish its role from
+public narrative. Keep claim status visible from the outset, preserve full
+proofs and reproducible evidence, distinguish actual findings from prospective
+applications, and avoid invented urgency, hype, misleading imagery, or
+unsupported claims of novelty or impact.
+
+Apply this through the existing editorial and public-exposition arrangements,
+including ordinary updates to existing publications at material advances.
+Do not create a new gate, scoring rubric, committee, CI job, or publisher.
+Do not rewrite evidence-locked records for stylistic reasons.
+
 Every research illustration must reveal a relationship, mechanism, obstruction,
 invariant, transformation or evidence pattern that the intended reader would
 otherwise struggle to understand. Choose the representation from the mathematics
